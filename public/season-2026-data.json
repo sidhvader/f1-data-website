@@ -2,8 +2,8 @@
   "season": 2026,
   "source": "OpenF1",
   "sourceUrl": "https://api.openf1.org/v1",
-  "updatedAt": "2026-11-29T07:34:35.947Z",
-  "completedSessionCount": 110,
+  "updatedAt": "2026-11-29T20:36:59.133Z",
+  "completedSessionCount": 111,
   "sessions": [
     {
       "id": "11465",
@@ -1335,7 +1335,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-29T16:00:00+00:00",
       "dateEnd": "2026-11-29T18:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11429",
