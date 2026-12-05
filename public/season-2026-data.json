@@ -2,8 +2,8 @@
   "season": 2026,
   "source": "OpenF1",
   "sourceUrl": "https://api.openf1.org/v1",
-  "updatedAt": "2026-12-05T07:55:15.851Z",
-  "completedSessionCount": 113,
+  "updatedAt": "2026-12-05T20:35:00.539Z",
+  "completedSessionCount": 115,
   "sessions": [
     {
       "id": "11465",
@@ -1371,7 +1371,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-05T10:30:00+00:00",
       "dateEnd": "2026-12-05T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11432",
@@ -1383,7 +1383,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-05T14:00:00+00:00",
       "dateEnd": "2026-12-05T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11436",
