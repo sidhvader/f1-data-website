@@ -2,8 +2,8 @@
   "season": 2026,
   "source": "OpenF1",
   "sourceUrl": "https://api.openf1.org/v1",
-  "updatedAt": "2026-06-10T23:52:38.748Z",
-  "completedSessionCount": 36,
+  "updatedAt": "2026-12-08T02:09:04.248Z",
+  "completedSessionCount": 116,
   "sessions": [
     {
       "id": "11465",
@@ -447,7 +447,7 @@
       "country": "Spain",
       "dateStart": "2026-06-12T11:30:00+00:00",
       "dateEnd": "2026-06-12T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11301",
@@ -459,7 +459,7 @@
       "country": "Spain",
       "dateStart": "2026-06-12T15:00:00+00:00",
       "dateEnd": "2026-06-12T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11302",
@@ -471,7 +471,7 @@
       "country": "Spain",
       "dateStart": "2026-06-13T10:30:00+00:00",
       "dateEnd": "2026-06-13T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11303",
@@ -483,7 +483,7 @@
       "country": "Spain",
       "dateStart": "2026-06-13T14:00:00+00:00",
       "dateEnd": "2026-06-13T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11307",
@@ -495,7 +495,7 @@
       "country": "Spain",
       "dateStart": "2026-06-14T13:00:00+00:00",
       "dateEnd": "2026-06-14T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11308",
@@ -507,7 +507,7 @@
       "country": "Austria",
       "dateStart": "2026-06-26T11:30:00+00:00",
       "dateEnd": "2026-06-26T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11309",
@@ -519,7 +519,7 @@
       "country": "Austria",
       "dateStart": "2026-06-26T15:00:00+00:00",
       "dateEnd": "2026-06-26T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11310",
@@ -531,7 +531,7 @@
       "country": "Austria",
       "dateStart": "2026-06-27T10:30:00+00:00",
       "dateEnd": "2026-06-27T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11311",
@@ -543,7 +543,7 @@
       "country": "Austria",
       "dateStart": "2026-06-27T14:00:00+00:00",
       "dateEnd": "2026-06-27T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11315",
@@ -555,7 +555,7 @@
       "country": "Austria",
       "dateStart": "2026-06-28T13:00:00+00:00",
       "dateEnd": "2026-06-28T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11316",
@@ -567,7 +567,7 @@
       "country": "United Kingdom",
       "dateStart": "2026-07-03T11:30:00+00:00",
       "dateEnd": "2026-07-03T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11317",
@@ -579,7 +579,7 @@
       "country": "United Kingdom",
       "dateStart": "2026-07-03T15:30:00+00:00",
       "dateEnd": "2026-07-03T16:14:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11321",
@@ -591,7 +591,7 @@
       "country": "United Kingdom",
       "dateStart": "2026-07-04T11:00:00+00:00",
       "dateEnd": "2026-07-04T12:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11322",
@@ -603,7 +603,7 @@
       "country": "United Kingdom",
       "dateStart": "2026-07-04T15:00:00+00:00",
       "dateEnd": "2026-07-04T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11326",
@@ -615,7 +615,7 @@
       "country": "United Kingdom",
       "dateStart": "2026-07-05T14:00:00+00:00",
       "dateEnd": "2026-07-05T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11327",
@@ -627,7 +627,7 @@
       "country": "Belgium",
       "dateStart": "2026-07-17T11:30:00+00:00",
       "dateEnd": "2026-07-17T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11328",
@@ -639,7 +639,7 @@
       "country": "Belgium",
       "dateStart": "2026-07-17T15:00:00+00:00",
       "dateEnd": "2026-07-17T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11329",
@@ -651,7 +651,7 @@
       "country": "Belgium",
       "dateStart": "2026-07-18T10:30:00+00:00",
       "dateEnd": "2026-07-18T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11330",
@@ -663,7 +663,7 @@
       "country": "Belgium",
       "dateStart": "2026-07-18T14:00:00+00:00",
       "dateEnd": "2026-07-18T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11334",
@@ -675,7 +675,7 @@
       "country": "Belgium",
       "dateStart": "2026-07-19T13:00:00+00:00",
       "dateEnd": "2026-07-19T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11335",
@@ -687,7 +687,7 @@
       "country": "Hungary",
       "dateStart": "2026-07-24T11:30:00+00:00",
       "dateEnd": "2026-07-24T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11336",
@@ -699,7 +699,7 @@
       "country": "Hungary",
       "dateStart": "2026-07-24T15:00:00+00:00",
       "dateEnd": "2026-07-24T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11337",
@@ -711,7 +711,7 @@
       "country": "Hungary",
       "dateStart": "2026-07-25T10:30:00+00:00",
       "dateEnd": "2026-07-25T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11338",
@@ -723,7 +723,7 @@
       "country": "Hungary",
       "dateStart": "2026-07-25T14:00:00+00:00",
       "dateEnd": "2026-07-25T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11342",
@@ -735,7 +735,7 @@
       "country": "Hungary",
       "dateStart": "2026-07-26T13:00:00+00:00",
       "dateEnd": "2026-07-26T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11343",
@@ -747,7 +747,7 @@
       "country": "Netherlands",
       "dateStart": "2026-08-21T10:30:00+00:00",
       "dateEnd": "2026-08-21T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11344",
@@ -759,7 +759,7 @@
       "country": "Netherlands",
       "dateStart": "2026-08-21T14:30:00+00:00",
       "dateEnd": "2026-08-21T15:14:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11348",
@@ -771,7 +771,7 @@
       "country": "Netherlands",
       "dateStart": "2026-08-22T10:00:00+00:00",
       "dateEnd": "2026-08-22T11:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11349",
@@ -783,7 +783,7 @@
       "country": "Netherlands",
       "dateStart": "2026-08-22T14:00:00+00:00",
       "dateEnd": "2026-08-22T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11353",
@@ -795,7 +795,7 @@
       "country": "Netherlands",
       "dateStart": "2026-08-23T13:00:00+00:00",
       "dateEnd": "2026-08-23T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11354",
@@ -807,7 +807,7 @@
       "country": "Italy",
       "dateStart": "2026-09-04T10:30:00+00:00",
       "dateEnd": "2026-09-04T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11355",
@@ -819,7 +819,7 @@
       "country": "Italy",
       "dateStart": "2026-09-04T14:00:00+00:00",
       "dateEnd": "2026-09-04T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11356",
@@ -831,7 +831,7 @@
       "country": "Italy",
       "dateStart": "2026-09-05T10:30:00+00:00",
       "dateEnd": "2026-09-05T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11357",
@@ -843,7 +843,7 @@
       "country": "Italy",
       "dateStart": "2026-09-05T14:00:00+00:00",
       "dateEnd": "2026-09-05T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11361",
@@ -855,7 +855,7 @@
       "country": "Italy",
       "dateStart": "2026-09-06T13:00:00+00:00",
       "dateEnd": "2026-09-06T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11362",
@@ -867,7 +867,7 @@
       "country": "Spain",
       "dateStart": "2026-09-11T11:30:00+00:00",
       "dateEnd": "2026-09-11T12:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11363",
@@ -879,7 +879,7 @@
       "country": "Spain",
       "dateStart": "2026-09-11T15:00:00+00:00",
       "dateEnd": "2026-09-11T16:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11364",
@@ -891,7 +891,7 @@
       "country": "Spain",
       "dateStart": "2026-09-12T10:30:00+00:00",
       "dateEnd": "2026-09-12T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11365",
@@ -903,7 +903,7 @@
       "country": "Spain",
       "dateStart": "2026-09-12T14:00:00+00:00",
       "dateEnd": "2026-09-12T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11369",
@@ -915,7 +915,7 @@
       "country": "Spain",
       "dateStart": "2026-09-13T13:00:00+00:00",
       "dateEnd": "2026-09-13T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11370",
@@ -927,7 +927,7 @@
       "country": "Azerbaijan",
       "dateStart": "2026-09-24T08:30:00+00:00",
       "dateEnd": "2026-09-24T09:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11371",
@@ -939,7 +939,7 @@
       "country": "Azerbaijan",
       "dateStart": "2026-09-24T12:00:00+00:00",
       "dateEnd": "2026-09-24T13:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11372",
@@ -951,7 +951,7 @@
       "country": "Azerbaijan",
       "dateStart": "2026-09-25T08:30:00+00:00",
       "dateEnd": "2026-09-25T09:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11373",
@@ -963,7 +963,7 @@
       "country": "Azerbaijan",
       "dateStart": "2026-09-25T12:00:00+00:00",
       "dateEnd": "2026-09-25T13:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11377",
@@ -975,7 +975,7 @@
       "country": "Azerbaijan",
       "dateStart": "2026-09-26T11:00:00+00:00",
       "dateEnd": "2026-09-26T13:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11378",
@@ -987,7 +987,7 @@
       "country": "Singapore",
       "dateStart": "2026-10-09T08:30:00+00:00",
       "dateEnd": "2026-10-09T09:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11379",
@@ -999,7 +999,7 @@
       "country": "Singapore",
       "dateStart": "2026-10-09T12:30:00+00:00",
       "dateEnd": "2026-10-09T13:14:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11383",
@@ -1010,8 +1010,8 @@
       "location": "Marina Bay",
       "country": "Singapore",
       "dateStart": "2026-10-10T09:00:00+00:00",
-      "dateEnd": "2026-10-10T10:00:00+00:00",
-      "status": "scheduled"
+      "dateEnd": "2026-10-10T09:30:00+00:00",
+      "status": "completed"
     },
     {
       "id": "11384",
@@ -1023,7 +1023,7 @@
       "country": "Singapore",
       "dateStart": "2026-10-10T13:00:00+00:00",
       "dateEnd": "2026-10-10T14:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11388",
@@ -1035,7 +1035,7 @@
       "country": "Singapore",
       "dateStart": "2026-10-11T12:00:00+00:00",
       "dateEnd": "2026-10-11T14:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11389",
@@ -1047,7 +1047,7 @@
       "country": "United States",
       "dateStart": "2026-10-23T17:30:00+00:00",
       "dateEnd": "2026-10-23T18:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11390",
@@ -1059,7 +1059,7 @@
       "country": "United States",
       "dateStart": "2026-10-23T21:00:00+00:00",
       "dateEnd": "2026-10-23T22:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11391",
@@ -1071,7 +1071,7 @@
       "country": "United States",
       "dateStart": "2026-10-24T17:30:00+00:00",
       "dateEnd": "2026-10-24T18:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11392",
@@ -1083,7 +1083,7 @@
       "country": "United States",
       "dateStart": "2026-10-24T21:00:00+00:00",
       "dateEnd": "2026-10-24T22:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11396",
@@ -1095,7 +1095,7 @@
       "country": "United States",
       "dateStart": "2026-10-25T20:00:00+00:00",
       "dateEnd": "2026-10-25T22:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11397",
@@ -1107,7 +1107,7 @@
       "country": "Mexico",
       "dateStart": "2026-10-30T18:30:00+00:00",
       "dateEnd": "2026-10-30T19:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11398",
@@ -1119,7 +1119,7 @@
       "country": "Mexico",
       "dateStart": "2026-10-30T22:00:00+00:00",
       "dateEnd": "2026-10-30T23:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11399",
@@ -1131,7 +1131,7 @@
       "country": "Mexico",
       "dateStart": "2026-10-31T17:30:00+00:00",
       "dateEnd": "2026-10-31T18:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11400",
@@ -1143,7 +1143,7 @@
       "country": "Mexico",
       "dateStart": "2026-10-31T21:00:00+00:00",
       "dateEnd": "2026-10-31T22:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11404",
@@ -1155,7 +1155,7 @@
       "country": "Mexico",
       "dateStart": "2026-11-01T20:00:00+00:00",
       "dateEnd": "2026-11-01T22:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11405",
@@ -1167,7 +1167,7 @@
       "country": "Brazil",
       "dateStart": "2026-11-06T15:30:00+00:00",
       "dateEnd": "2026-11-06T16:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11406",
@@ -1179,7 +1179,7 @@
       "country": "Brazil",
       "dateStart": "2026-11-06T19:00:00+00:00",
       "dateEnd": "2026-11-06T20:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11407",
@@ -1191,7 +1191,7 @@
       "country": "Brazil",
       "dateStart": "2026-11-07T14:30:00+00:00",
       "dateEnd": "2026-11-07T15:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11408",
@@ -1203,7 +1203,7 @@
       "country": "Brazil",
       "dateStart": "2026-11-07T18:00:00+00:00",
       "dateEnd": "2026-11-07T19:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11412",
@@ -1215,7 +1215,7 @@
       "country": "Brazil",
       "dateStart": "2026-11-08T17:00:00+00:00",
       "dateEnd": "2026-11-08T19:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11413",
@@ -1227,7 +1227,7 @@
       "country": "United States",
       "dateStart": "2026-11-20T00:30:00+00:00",
       "dateEnd": "2026-11-20T01:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11414",
@@ -1239,7 +1239,7 @@
       "country": "United States",
       "dateStart": "2026-11-20T04:00:00+00:00",
       "dateEnd": "2026-11-20T05:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11415",
@@ -1251,7 +1251,7 @@
       "country": "United States",
       "dateStart": "2026-11-21T00:30:00+00:00",
       "dateEnd": "2026-11-21T01:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11416",
@@ -1263,7 +1263,7 @@
       "country": "United States",
       "dateStart": "2026-11-21T04:00:00+00:00",
       "dateEnd": "2026-11-21T05:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11420",
@@ -1275,7 +1275,7 @@
       "country": "United States",
       "dateStart": "2026-11-22T04:00:00+00:00",
       "dateEnd": "2026-11-22T06:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11421",
@@ -1287,7 +1287,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-27T13:30:00+00:00",
       "dateEnd": "2026-11-27T14:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11422",
@@ -1299,7 +1299,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-27T17:00:00+00:00",
       "dateEnd": "2026-11-27T18:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11423",
@@ -1311,7 +1311,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-28T14:30:00+00:00",
       "dateEnd": "2026-11-28T15:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11424",
@@ -1323,7 +1323,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-28T18:00:00+00:00",
       "dateEnd": "2026-11-28T19:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11428",
@@ -1335,7 +1335,7 @@
       "country": "Qatar",
       "dateStart": "2026-11-29T16:00:00+00:00",
       "dateEnd": "2026-11-29T18:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11429",
@@ -1347,7 +1347,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-04T09:30:00+00:00",
       "dateEnd": "2026-12-04T10:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11430",
@@ -1359,7 +1359,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-04T13:00:00+00:00",
       "dateEnd": "2026-12-04T14:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11431",
@@ -1371,7 +1371,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-05T10:30:00+00:00",
       "dateEnd": "2026-12-05T11:30:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11432",
@@ -1383,7 +1383,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-05T14:00:00+00:00",
       "dateEnd": "2026-12-05T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     },
     {
       "id": "11436",
@@ -1395,7 +1395,7 @@
       "country": "United Arab Emirates",
       "dateStart": "2026-12-06T13:00:00+00:00",
       "dateEnd": "2026-12-06T15:00:00+00:00",
-      "status": "scheduled"
+      "status": "completed"
     }
   ],
   "drivers": [
@@ -1426,13 +1426,6 @@
       "number": 16,
       "team": "Ferrari",
       "color": "#ED1131"
-    },
-    {
-      "id": "OCO",
-      "name": "Esteban Ocon",
-      "number": 31,
-      "team": "Haas F1 Team",
-      "color": "#9C9FA2"
     },
     {
       "id": "ALO",
@@ -1538,6 +1531,13 @@
       "number": 10,
       "team": "Alpine",
       "color": "#00A1E8"
+    },
+    {
+      "id": "CAM",
+      "name": "Rafael Camara",
+      "number": 51,
+      "team": "Haas F1 Team",
+      "color": "#9C9FA2"
     },
     {
       "id": "PER",
